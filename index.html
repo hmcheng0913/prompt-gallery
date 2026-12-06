@@ -5920,6 +5920,24 @@ Pinned: [list]. I want visitors to: [follow / click / DM].
 Then: for each NEW comment that matches, post the reply + send the dm, and log the commenter as a lead.
 Rules: ONE link, in the DM only. If a comment doesn't match any rule, defer it to me (don't guess).`,
     placeholders: ["KEYWORD"]
+  },
+  {
+    id: "hmc-technique-pyramid-principle-1",
+    title: "金字塔原理寫報告五條",
+    category: "提示詞技巧",
+    model: "通用",
+    source: "HMC 貼上（原始出處未註明）",
+    sourceUrl: "",
+    note: "叫 AI 寫報告時多打一句「用金字塔原理寫。」；五條可直接貼給 AI。",
+    tags: ["金字塔原理", "報告", "結論先行", "MECE", "SCQA"],
+    prompt: `用金字塔原理寫。
+
+1. 第一段就是結論，不先鋪背景
+2. 結論底下放 3 到 5 個支撐點，彼此不重疊、加起來不漏
+3. 小標寫成結論句，不寫名詞
+4. 每一組的點用同一種順序排：時間、結構，或重要性
+5. 需要開場，就先講已知，再講變化，然後直接給答案`,
+    placeholders: []
   }
 ];
 
