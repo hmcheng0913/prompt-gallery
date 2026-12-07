@@ -5938,6 +5938,84 @@ Rules: ONE link, in the DM only. If a comment doesn't match any rule, defer it t
 4. 每一組的點用同一種順序排：時間、結構，或重要性
 5. 需要開場，就先講已知，再講變化，然後直接給答案`,
     placeholders: []
+  },
+  {
+    id: "thinking-technique-first-principles",
+    title: "第一性原理思維",
+    category: "提示詞技巧",
+    model: "通用",
+    source: "來源未提供（社群貼文）",
+    sourceUrl: "",
+    note: "訓練 AI、Agents 與自己底層邏輯的五個思考 Prompts 之一",
+    tags: ["第一性原理", "思考框架", "拆解"],
+    prompt: `不要直接給我答案
+先問我在這件事的基礎層面上
+最確信什麼是真實的
+將問題拆解至最根本的原理
+再根據這些事實由下往上推論
+最後將結論重新對照基礎事實`,
+    placeholders: []
+  },
+  {
+    id: "thinking-technique-counter-verification",
+    title: "反向驗證",
+    category: "提示詞技巧",
+    model: "通用",
+    source: "來源未提供（社群貼文）",
+    sourceUrl: "",
+    note: "訓練 AI、Agents 與自己底層邏輯的五個思考 Prompts 之一",
+    tags: ["反向驗證", "假設", "反例", "思考框架"],
+    prompt: `不要預設我的觀點是正確的
+找出我論述中最脆弱的三個假設
+提出足以推翻我結論的反例
+並告訴我需要哪些證據才能驗證`,
+    placeholders: []
+  },
+  {
+    id: "thinking-technique-second-order",
+    title: "二階思維",
+    category: "提示詞技巧",
+    model: "通用",
+    source: "來源未提供（社群貼文）",
+    sourceUrl: "",
+    note: "訓練 AI、Agents 與自己底層邏輯的五個思考 Prompts 之一",
+    tags: ["二階思維", "決策", "隱性成本", "思考框架"],
+    prompt: `除了分析這個決策會帶來什麼結果
+也分析這些結果接下來會產生什麼影響
+分別推演短期 中期及長期的連鎖效應
+找出我可能忽略的隱性成本`,
+    placeholders: []
+  },
+  {
+    id: "thinking-technique-rebuild-from-zero",
+    title: "從零重建",
+    category: "提示詞技巧",
+    model: "通用",
+    source: "來源未提供（社群貼文）",
+    sourceUrl: "",
+    note: "訓練 AI、Agents 與自己底層邏輯的五個思考 Prompts 之一",
+    tags: ["從零重建", "方案設計", "思考框架"],
+    prompt: `假設現有的解決方案與產業慣例都不存在
+只根據客觀事實 目標與限制條件
+你會如何從零設計一套解決方案
+再比較它與現行做法的優劣`,
+    placeholders: []
+  },
+  {
+    id: "thinking-technique-blind-spots",
+    title: "認知盲區",
+    category: "提示詞技巧",
+    model: "通用",
+    source: "來源未提供（社群貼文）",
+    sourceUrl: "",
+    note: "訓練 AI、Agents 與自己底層邏輯的五個思考 Prompts 之一",
+    tags: ["認知盲區", "未知", "驗證", "思考框架"],
+    prompt: `根據我們目前的討論
+區分我已知的事實 未經驗證的假設
+以及我可能根本沒有意識到的未知
+不要替我填補未知
+而是教我如何驗證`,
+    placeholders: []
   }
 ];
 
